@@ -1,0 +1,7 @@
+{
+  "name": "MoodCam",
+  "description": "Real-time emotion detection dashboard with webcam integration, face tracking, and analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
